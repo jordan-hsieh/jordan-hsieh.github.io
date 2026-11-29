@@ -285,3 +285,12 @@ main.wrap > .section:last-child {
     justify-self: end;
   }
 }
+
+.pubgroup > h2[id] {
+  scroll-margin-block-start: calc(73px + 1.25rem);
+}
+@media (max-width: 720px) {
+  .pubgroup > h2[id] {
+    scroll-margin-block-start: calc(65px + 1.25rem);
+  }
+}
