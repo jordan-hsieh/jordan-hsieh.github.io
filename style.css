@@ -178,6 +178,15 @@
 .media-stage img {
   max-height: var(--gallery-image-height);
 }
+.media-stage video {
+  display: block;
+  width: 100%;
+  max-height: var(--gallery-image-height);
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #111719;
+  border-radius: 8px;
+}
 .media-stage > .satellite-render {
   width: min(100%, calc(var(--gallery-image-height) * 1381 / 853));
 }
