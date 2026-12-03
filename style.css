@@ -180,9 +180,10 @@
 }
 .media-stage video {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   max-height: var(--gallery-image-height);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1451 / 1062;
   object-fit: contain;
   background: #111719;
   border-radius: 8px;
