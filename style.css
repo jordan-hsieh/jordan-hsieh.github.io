@@ -26,6 +26,7 @@
 
 
 .hero h1 {
+  margin-bottom: .35rem;
   font-size: clamp(2.15rem, 4.2vw, 3.3rem);
   letter-spacing: -.045em;
   line-height: 1.12;
@@ -353,5 +354,13 @@ main.wrap > .section:last-child {
 }
 
 .research-wrap .page-intro {
+  font-size: inherit;
+}
+
+.hero .hero-alternate-name {
+  margin: 0 0 1.25rem;
+  font-weight: 600;
+}
+.hero .lead {
   font-size: inherit;
 }
