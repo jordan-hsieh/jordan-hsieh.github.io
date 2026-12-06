@@ -318,3 +318,33 @@ main.wrap > .section:last-child {
 #projects > .mini {
   margin-top: 18px;
 }
+
+.research-wrap .project-copy h3 {
+  margin-bottom: .35rem;
+}
+.research-wrap .project-copy .research-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .15rem .6rem;
+  color: var(--muted);
+  font-size: .9rem;
+  margin-bottom: .85rem;
+}
+.research-project-area {
+  color: var(--blue);
+  font-weight: 650;
+}
+.research-project-area::before {
+  content: "·";
+  margin-inline-end: .6rem;
+  color: var(--muted);
+}
+@media (max-width: 720px) {
+  .research-wrap .project-copy .research-project-meta {
+    flex-direction: column;
+  }
+  .research-project-area::before {
+    content: none;
+  }
+}
