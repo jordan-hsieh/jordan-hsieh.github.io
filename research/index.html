@@ -25,9 +25,13 @@
     <button class="media-next" type="button" aria-label="Next Confined quadrotor flight item">Next</button>
   </div>
 </div>
-<div class="project-copy"><p class="meta">University of Pennsylvania · Robotics</p><h3>Quadrotor flight through narrow tubes</h3><p>A quadrotor flying inside a narrow tube can be pushed off course by its own rotor airflow as it interacts with the walls. I built a reconfigurable 12-meter testbed with motion capture for horizontal and vertical flight. We combined simplified aerodynamic models with a neural network that learned the disturbances those models missed, then used the combined prediction to compensate during flight.</p><p>The learned correction transferred to unseen tube diameters after training on less than 30 seconds of flight data. In the 180 mm tube shown in the cross-section, radial tracking RMSE was 32.6 mm with the nominal controller, 19.9 mm with the physics model, and 10.8 mm with the learned correction.</p>
-<p>Horizontal and vertical flight still required separate models. This motivates the next question: can separately learned models of wind and wall effects predict their combined influence, and can a controller account for uncertainty in those predictions while maintaining wall clearance and respecting actuator limits?</p>
-<p class="muted">First-author manuscript in preparation for IEEE Robotics and Automation Letters.</p></div></article>
+<div class="project-copy">
+  <p class="meta">University of Pennsylvania · Learning-Based Flight Control</p>
+  <h3>Quadrotor flight through narrow tubes</h3>
+  <p>Inside a narrow tube, airflow from a quadrotor’s rotors interacts with nearby walls and can push it off course. I evaluated geometric control, nonlinear model predictive control, and L₁ adaptive augmentation on a 12-meter reconfigurable testbed with motion capture. In tubes just 1.4 times as wide as the vehicle, the tested controllers could not consistently prevent wall contact without explicit models of these disturbances.</p>
+  <p>The proposed approach combined physics-based reduced-order models for horizontal and vertical flight with residuals learned from under 30 seconds of flight data using knowledge-based neural ordinary differential equations. The predicted disturbances served as feedforward compensation in a geometric controller. In hardware tests, tracking error fell by up to 76% relative to the nominal controller, and the approach achieved a 95% contact-free success rate in a 160 mm tube unseen during training. In the 180 mm tube shown in the cross-section, radial tracking RMSE fell from 32.6 mm with the nominal controller to 19.9 mm with physics-based compensation and 10.8 mm with the learned correction.</p>
+  <p class="muted">First-author manuscript in preparation for IEEE Robotics and Automation Letters.</p>
+</div></article>
 <article class="project research-project"><div class="project-media" role="group" aria-label="Plasma propulsion media">
   <div class="media-slides">
     <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-test.jpg" alt="Plasma discharge test" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge test</figcaption></figure>
@@ -41,7 +45,12 @@
     <button class="media-next" type="button" aria-label="Next Plasma propulsion item">Next</button>
   </div>
 </div>
-<div class="project-copy"><p class="meta">National Cheng Kung University · Propulsion</p><h3>Predicting plasma behavior from sparse data</h3><p>Characterizing every plasma thruster configuration experimentally is impractical, and high-fidelity simulations are computationally expensive. I used limited laboratory measurements to train Gaussian process models that predict how plasma discharges respond to changes in operating conditions.</p><p>In a cluster, each thruster’s plume changes the plasma conditions around its neighbors. I explored whether estimates of those local conditions could connect models of individual thrusters and pairwise plume interactions, allowing predictions for configurations that had yet to be tested.</p></div></article>
+<div class="project-copy">
+  <p class="meta">National Cheng Kung University · Data-Driven Dynamics Modeling</p>
+  <h3>System identification for plasma propulsion</h3>
+  <p>Predictive control of plasma thrusters requires models that capture how the discharge responds to changes in operating conditions. High-fidelity simulations were too computationally expensive for this purpose, and laboratory measurements were sparse and noisy. Extending predictions to thruster clusters posed a further challenge because each thruster’s plume changes the local plasma conditions around its neighbors.</p>
+  <p>I led a nonlinear system identification project that used Gaussian process surrogates to predict discharge responses from limited measurements. To extend predictions to new cluster configurations, we coupled models of individual thrusters and pairwise plume interactions through estimates of local plasma conditions. The coupled models generated predictions for configurations unseen during training. The broader propulsion research produced six peer-reviewed journal articles, four as first author.</p>
+</div></article>
 <article class="project research-project"><div class="project-media" role="group" aria-label="Satellite attitude control media">
   <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Satellite attitude control hardware" loading="lazy" decoding="async"></div></div><figcaption>Satellite attitude control hardware</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image satellite-render"><img src="/assets/satellite-illustration.png" alt="Satellite structure illustration" loading="lazy" decoding="async"></div></div><figcaption>Satellite structure illustration</figcaption></figure></div>
@@ -51,7 +60,12 @@
     <button class="media-next" type="button" aria-label="Next Satellite attitude control item">Next</button>
   </div>
 </div>
-<div class="project-copy"><p class="meta">Tensor Tech · Space systems</p><h3>Satellite attitude control</h3><p>A small satellite has to point accurately using noisy sensor measurements and limited torque and power. At Tensor Tech, I developed an extended Kalman filter for attitude estimation and helped design the control algorithms and the actuators that produce torque.</p><p>Orbital simulations evaluated pointing and power consumption, and a test bench helped characterize how the control system performed on hardware.</p></div></article>
+<div class="project-copy">
+  <p class="meta">Tensor Tech · State Estimation and Constrained Control</p>
+  <h3>Satellite attitude estimation and control</h3>
+  <p>Small satellites must point accurately with noisy onboard measurements and tight limits on torque, power, and spacecraft volume. A conventional three-axis reaction-wheel arrangement uses three fixed-axis wheels. Fitting multi-axis actuation within a small spacecraft motivated the development of a more compact architecture.</p>
+  <p>I developed an extended Kalman filter for onboard attitude estimation and co-designed controllers and actuator architectures for customer satellite missions. Our team also developed a compact, variable-speed, single-gimbal control moment gyroscope driven by a spherical motor. The flight system achieved ±0.2° pointing accuracy in orbit under torque and power constraints.</p>
+</div></article>
 <article class="project research-project"><div class="project-media" role="group" aria-label="Retractable energy systems media">
   <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Retractable solar generator concept" loading="lazy" decoding="async"></div></div><figcaption>Retractable solar generator concept</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-wind.png" alt="Retractable wind generator concept" loading="lazy" decoding="async"></div></div><figcaption>Retractable wind generator concept</figcaption></figure>
@@ -63,7 +77,13 @@
     <button class="media-next" type="button" aria-label="Next Retractable energy systems item">Next</button>
   </div>
 </div>
-<div class="project-copy"><p class="meta">National Cheng Kung University · Energy systems</p><h3>Coordinating retractable energy units</h3><p>A retractable energy unit can raise either a solar or a wind generator from underground. The challenge is choosing which one to deploy as sunlight and wind vary from one location to the next.</p><div class="mini"><a href="https://patents.google.com/patent/US12308643B2/en" target="_blank" rel="noopener noreferrer">U.S. Patent 12,308,643 B2</a></div><p>I led the development of a local sensor network, a weather model, and a strategy for coordinating deployment. The system generated 47% more energy than a baseline that used regional forecasts alone.</p></div>
+<div class="project-copy">
+  <p class="meta">National Cheng Kung University · Multi-Agent Coordination</p>
+  <h3>Coordinating retractable energy units</h3>
+  <p>Solar and wind conditions can vary across nearby sites, creating an opportunity to increase renewable energy generation by coordinating which resource each unit uses. Each retractable unit stores solar and wind generators underground and raises one as local conditions change. Regional weather forecasts provided a baseline for generator selection, but their spatial resolution was too coarse to capture differences across individual units.</p>
+  <p>I led the development of a local sensor network and a machine-learning weather model. We integrated site-specific forecasts into a multi-agent coordination architecture for generator selection and deployment. The system generated 47% more energy than the baseline that used regional forecasts alone.</p>
+  <div class="mini"><a href="https://patents.google.com/patent/US12308643B2/en" target="_blank" rel="noopener noreferrer">U.S. Patent 12,308,643 B2</a></div>
+</div>
 <section class="project-demos" aria-labelledby="energy-demos">
   <h4 id="energy-demos">Deployment and retraction videos</h4>
   <div class="video-pair"><figure><video src="/assets/solar-deploy.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Deployment"></video><figcaption>Solar generator · Deployment</figcaption></figure><figure><video src="/assets/solar-retract.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Retraction"></video><figcaption>Solar generator · Retraction</figcaption></figure></div>
