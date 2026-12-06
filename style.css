@@ -344,3 +344,7 @@ main.wrap > .section:last-child {
     content: none;
   }
 }
+
+.research-wrap .page-intro {
+  font-size: 1.1rem;
+}
