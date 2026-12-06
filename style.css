@@ -50,10 +50,10 @@
 .project-media { min-width: 0; }
 @media (min-width: 721px) {
   .research-project:nth-of-type(odd) {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
   }
   .research-project:nth-of-type(even) {
-    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
   }
 }
 .research-project:nth-of-type(even) .project-media { order: 2; }
