@@ -344,14 +344,3 @@ main.wrap > .section:last-child {
     content: none;
   }
 }
-
-.research-results {
-  grid-column: 1 / -1;
-}
-.research-results h4 {
-  margin: 0 0 .5rem;
-  font-size: 1.05rem;
-}
-.research-results p:last-child {
-  margin-bottom: 0;
-}
