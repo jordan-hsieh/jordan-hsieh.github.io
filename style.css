@@ -344,3 +344,12 @@ main.wrap > .section:last-child {
     content: none;
   }
 }
+
+@media (min-width: 721px) {
+  .confined-flight-project {
+    align-items: start;
+  }
+  .confined-flight-project .media-stage {
+    align-items: start;
+  }
+}
