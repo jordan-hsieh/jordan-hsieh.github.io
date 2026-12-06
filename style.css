@@ -47,7 +47,14 @@
 
 .home-about .about-grid { margin-top: 2rem; }
 .project-media { min-width: 0; }
-.research-project { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); }
+@media (min-width: 721px) {
+  .research-project:nth-of-type(odd) {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
+  }
+  .research-project:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  }
+}
 .research-project:nth-of-type(even) .project-media { order: 2; }
 .media-slide, .video-pair figure { margin: 0; }
 .video-pair video {
