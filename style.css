@@ -46,7 +46,7 @@
   .project:nth-of-type(even) .project-gallery { order: 0; }
 }
 
-.home-about .about-grid { margin-top: 2rem; }
+.home-about .about-grid { margin-top: 2.5rem; }
 .project-media { min-width: 0; }
 @media (min-width: 721px) {
   .research-project:nth-of-type(odd) {
