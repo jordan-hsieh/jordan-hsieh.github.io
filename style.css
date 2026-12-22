@@ -433,8 +433,13 @@ main.wrap:not(.publications) > .section:last-child {
 #quadrotor-flight .media-stage {
   block-size: auto;
 }
-#quadrotor-flight .media-slide[hidden] {
-  display: none;
+#quadrotor-flight .media-slides:has(> .media-slide[hidden]) {
+  grid-template-rows: auto auto;
+}
+#quadrotor-flight .media-slides:has(> .media-slide[hidden]) > .media-slide {
+  display: grid;
+  grid-area: 1 / 1 / span 2;
+  grid-template-rows: subgrid;
 }
 #quadrotor-flight .media-controls:not([hidden]) {
   margin-top: .625rem;
