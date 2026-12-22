@@ -393,6 +393,9 @@ main.wrap:not(.publications) > .section:last-child {
 .research-wrap > .section {
   padding-block-start: 0;
 }
+.research-wrap .project-copy {
+  font-size: 1rem;
+}
 .research-wrap .research-project {
   row-gap: 1.25rem;
   padding-block: 2.25rem 1.25rem;
