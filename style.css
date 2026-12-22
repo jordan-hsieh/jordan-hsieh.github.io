@@ -415,7 +415,14 @@ main.wrap:not(.publications) > .section:last-child {
   margin: .35rem 0 0;
 }
 @media (min-width: 721px) {
-  .research-project:nth-of-type(odd) > .project-copy {
+  .research-project:nth-of-type(odd) > .project-copy:not(.research-project-intro) {
     order: 1;
   }
+}
+
+.research-project-intro {
+  grid-column: 1 / -1;
+}
+.research-project-intro p {
+  margin-bottom: 0;
 }
