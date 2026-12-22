@@ -5,7 +5,7 @@
   padding-block: clamp(2.25rem, 6vw, 3.5rem) 2.25rem;
 }
 .publications .page-head h1 {
-  font-size: clamp(2.1rem, 3.2vw, 3rem);
+  font-size: clamp(2rem, 3vw, 2.75rem);
   margin-bottom: 0;
 }
 .publications .page-head .mini {
@@ -13,11 +13,11 @@
   margin-top: .875rem;
 }
 .publications .pubgroup {
-  padding-block: 2.25rem 1.25rem;
+  padding-block: 2.25rem 0;
 }
 .publications .pubgroup .citation {
   padding-block: .75rem;
-}.pubgroup h2{font-size:clamp(1.35rem,2.2vw,1.75rem);margin-bottom:16px}.pubgroup .eyebrow{margin-bottom:8px}.page-head .mini{gap:22px;margin-top:24px}
+}.pubgroup h2{font-size:clamp(1.25rem,2vw,1.625rem);margin-bottom:16px}.pubgroup .eyebrow{margin-bottom:8px}.page-head .mini{gap:22px;margin-top:24px}
 
 .theme-toggle {
   display: inline-grid;
@@ -289,7 +289,7 @@
   max-height: calc(var(--gallery-image-height) * .82);
 }
 
-main.wrap > .section:last-child {
+main.wrap:not(.publications) > .section:last-child {
   padding-bottom: clamp(24px, 3vw, 36px);
 }
 .foot {
