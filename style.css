@@ -21,6 +21,8 @@
 }
 .publications .pubgroup .citation {
   padding-block: .75rem;
+  font-size: 1rem;
+  line-height: 1.646875;
 }.pubgroup h2{font-size:clamp(1.25rem,2vw,1.625rem);margin-bottom:16px}.pubgroup .eyebrow{margin-bottom:8px}.page-head .mini{gap:22px;margin-top:24px}
 
 .theme-toggle {
