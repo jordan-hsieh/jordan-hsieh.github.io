@@ -415,7 +415,7 @@ main.wrap:not(.publications) > .section:last-child {
   margin: .35rem 0 0;
 }
 @media (min-width: 721px) {
-  .research-project > .project-copy {
+  .research-project:nth-of-type(odd) > .project-copy {
     order: 1;
   }
 }
