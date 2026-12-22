@@ -433,6 +433,14 @@ main.wrap:not(.publications) > .section:last-child {
 #quadrotor-flight .media-stage {
   block-size: auto;
 }
+@media (min-width: 721px) {
+  #quadrotor-flight > .project-media {
+    margin-block-start: .4375rem;
+  }
+  #quadrotor-flight .media-stage {
+    align-items: start;
+  }
+}
 #quadrotor-flight .media-slides:has(> .media-slide[hidden]) {
   grid-template-rows: auto auto;
 }
