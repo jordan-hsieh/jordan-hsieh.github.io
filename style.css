@@ -5,7 +5,7 @@
   padding-block: clamp(2.25rem, 6vw, 3.5rem) 2.25rem;
 }
 .publications .page-head h1 {
-  font-size: clamp(2.35rem, 3.6vw, 3.4rem);
+  font-size: clamp(2.1rem, 3.2vw, 3rem);
   margin-bottom: 0;
 }
 .publications .page-head .mini {
@@ -17,7 +17,7 @@
 }
 .publications .pubgroup .citation {
   padding-block: .75rem;
-}.pubgroup h2{font-size:clamp(1.5rem,2.5vw,2rem);margin-bottom:16px}.pubgroup .eyebrow{margin-bottom:8px}.page-head .mini{gap:22px;margin-top:24px}
+}.pubgroup h2{font-size:clamp(1.35rem,2.2vw,1.75rem);margin-bottom:16px}.pubgroup .eyebrow{margin-bottom:8px}.page-head .mini{gap:22px;margin-top:24px}
 
 .theme-toggle {
   display: inline-grid;
