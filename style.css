@@ -426,3 +426,16 @@ main.wrap:not(.publications) > .section:last-child {
 .research-project-intro p {
   margin-bottom: 0;
 }
+
+#quadrotor-flight {
+  row-gap: .875rem;
+}
+#quadrotor-flight .media-stage {
+  block-size: auto;
+}
+#quadrotor-flight .media-slide[hidden] {
+  display: none;
+}
+#quadrotor-flight .media-controls:not([hidden]) {
+  margin-top: .625rem;
+}
