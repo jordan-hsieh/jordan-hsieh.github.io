@@ -79,7 +79,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-.research-project:nth-of-type(even) .project-media { order: 2; }
 .media-slide, .video-pair figure { margin: 0; }
 .video-pair video {
   display: block;
@@ -113,7 +112,6 @@
 .media-count { color: var(--muted); font-size: .875rem; }
 @media (max-width: 720px) {
   .research-project { grid-template-columns: 1fr; }
-  .research-project:nth-of-type(even) .project-media { order: 0; }
 }
 @media (max-width: 480px) {
   .wrap { padding-inline: 16px; }
@@ -353,6 +351,7 @@ main.wrap:not(.publications) > .section:last-child {
 }
 
 .research-wrap .project-copy h3 {
+  font-size: 1rem;
   margin-bottom: .35rem;
 }
 .research-wrap .project-copy .research-project-meta {
