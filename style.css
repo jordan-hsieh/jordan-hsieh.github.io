@@ -335,7 +335,10 @@ main.wrap:not(.publications) > .section:last-child {
 }
 
 #projects {
-  padding-block: clamp(32px, 4vw, 52px) clamp(24px, 3vw, 38px);
+  padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+#projects > h2 {
+  margin-bottom: 1rem;
 }
 #projects > .project {
   padding-bottom: 0;
@@ -349,7 +352,7 @@ main.wrap:not(.publications) > .section:last-child {
   margin-bottom: 0;
 }
 #projects > .mini {
-  margin-top: 18px;
+  margin-top: 1rem;
 }
 
 .research-wrap .project-copy h3 {
@@ -468,4 +471,29 @@ main.wrap:not(.publications) > .section:last-child {
 }
 @media (max-width: 420px) {
   .publications { --publication-anchor-offset: 90px; }
+}
+
+.homepage .hero {
+  padding-block: clamp(2.25rem, 5vw, 4rem) clamp(2rem, 4vw, 3.5rem);
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+}
+.homepage .hero .lead {
+  margin-block-end: .875rem;
+}
+.homepage .hero .muted {
+  margin-block: 0;
+}
+.homepage .profile-links {
+  margin-block-start: 1.125rem;
+}
+.homepage > .career {
+  padding-block-start: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+.career .about-grid {
+  gap: clamp(1.5rem, 3vw, 2rem);
+}
+.career .entry {
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: .875rem;
+  padding-block: .875rem;
 }
