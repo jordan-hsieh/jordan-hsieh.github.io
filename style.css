@@ -19,9 +19,6 @@
 .publications .pubgroup:last-child {
   padding-block-end: 1.25rem;
 }
-.publications .page-head + .pubgroup {
-  padding-block-start: 2.625rem;
-}
 .publications .pubgroup .citation {
   padding-block: .75rem;
   font-size: 1rem;
