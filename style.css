@@ -393,7 +393,7 @@ main.wrap:not(.publications) > .section:last-child {
   padding-block-end: 1.5rem;
 }
 .research-wrap > .section {
-  padding-block-start: 1rem;
+  padding-block-start: 0;
 }
 .research-wrap .project-copy {
   font-size: 1rem;
@@ -402,9 +402,6 @@ main.wrap:not(.publications) > .section:last-child {
   row-gap: .875rem;
   padding-block: 2.25rem 1.25rem;
   align-items: start;
-}
-.research-wrap .research-project:first-of-type {
-  padding-block-start: 0;
 }
 .research-project-heading {
   grid-column: 1 / -1;
