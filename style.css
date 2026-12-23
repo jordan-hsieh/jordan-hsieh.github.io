@@ -341,7 +341,11 @@ main.wrap:not(.publications) > .section:last-child {
   margin-bottom: 1.25rem;
 }
 #projects > .project {
+  align-items: start;
   padding-bottom: 0;
+}
+#projects .project-copy > .meta {
+  line-height: 1.2;
 }
 #projects .project-visual :is(img, video) {
   height: auto;
@@ -352,6 +356,7 @@ main.wrap:not(.publications) > .section:last-child {
   margin-bottom: 0;
 }
 #projects > .mini {
+  justify-content: flex-end;
   margin-top: 1rem;
 }
 
