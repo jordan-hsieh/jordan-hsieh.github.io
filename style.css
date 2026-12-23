@@ -338,12 +338,12 @@ main.wrap:not(.publications) > .section:last-child {
   padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 #projects > h2 {
-  margin-bottom: 1rem;
+  margin-bottom: 1.25rem;
 }
 #projects > .project {
   padding-bottom: 0;
 }
-#projects .project-visual video {
+#projects .project-visual :is(img, video) {
   height: auto;
   aspect-ratio: 1451 / 1062;
   object-fit: contain;
