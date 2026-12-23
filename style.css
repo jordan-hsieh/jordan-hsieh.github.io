@@ -414,6 +414,7 @@ main.wrap:not(.publications) > .section:last-child {
 }
 .research-project-heading .meta {
   margin: .35rem 0 0;
+  font-size: .875rem;
   text-transform: none;
 }
 @media (min-width: 721px) {
