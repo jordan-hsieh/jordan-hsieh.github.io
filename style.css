@@ -340,6 +340,11 @@ main.wrap:not(.publications) > .section:last-child {
 #projects > .project {
   padding-bottom: 0;
 }
+#projects .project-visual video {
+  height: auto;
+  aspect-ratio: 1451 / 1062;
+  object-fit: contain;
+}
 #projects .project-copy p:last-child {
   margin-bottom: 0;
 }
