@@ -454,3 +454,7 @@ main.wrap:not(.publications) > .section:last-child {
 #quadrotor-flight .media-controls:not([hidden]) {
   margin-top: .625rem;
 }
+
+.publications .page-head .scholar-link {
+  margin-inline-start: auto;
+}
