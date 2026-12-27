@@ -349,6 +349,8 @@ main.wrap:not(.publications) > .section:last-child {
 }
 #projects .project-copy > .meta {
   line-height: 1.2;
+  color: var(--muted);
+  font-weight: 550;
   text-transform: none;
   letter-spacing: normal;
 }
