@@ -344,20 +344,25 @@ main.wrap:not(.publications) > .section:last-child {
   align-items: start;
   padding-bottom: 0;
 }
+#projects .project-copy > h3 {
+  margin-bottom: .375rem;
+}
 #projects .project-copy > .meta {
   line-height: 1.2;
+  text-transform: none;
+  letter-spacing: normal;
 }
 #projects .project-visual :is(img, video) {
   height: auto;
   aspect-ratio: 1451 / 1062;
   object-fit: contain;
 }
-#projects .project-copy p:last-child {
+#projects .project-copy p:last-of-type {
   margin-bottom: 0;
 }
-#projects > .mini {
+#projects .project-copy > .mini {
   justify-content: flex-end;
-  margin-top: 1rem;
+  margin-top: .75rem;
 }
 
 .research-wrap .project-copy h3 {
