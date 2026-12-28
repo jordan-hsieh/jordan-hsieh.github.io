@@ -51,7 +51,8 @@
 }
 #experience h4 { font-size: 1.25rem; line-height: 1.3; margin: 1.75rem 0 .65rem; }
 #experience .entry strong { text-wrap: balance; }
-#experience .entry .contribution { font-size: 1rem; margin-top: .5rem; color: var(--ink); }
+#experience .entry .contribution { font-size: 1rem; margin: .5rem 0 0; padding-inline-start: 1.2em; color: var(--ink); }
+#experience .contribution li + li { margin-top: .25rem; }
 #experience { scroll-margin-top: 6rem; }
 @media (max-width: 540px) {
   #experience .date:empty { display: none; }
@@ -93,12 +94,18 @@
 <div class="timeline">
 <div class="entry">
   <span class="date">2025–2026</span>
-  <div><strong>Research Staff</strong><p>University of Pennsylvania · ScalAR Lab</p><p>Advised by <a href="https://scalar.engineering.upenn.edu/" target="_blank" rel="noopener noreferrer">Professor M. Ani Hsieh</a></p><p class="contribution">Developed physics-guided learning and control methods for quadrotor flight in confined environments. Built an experimental testbed to evaluate geometric, nonlinear model predictive, and adaptive control strategies.</p></div>
+  <div><strong>Research Staff</strong><p>University of Pennsylvania · ScalAR Lab</p><p>Advised by Professor M. Ani Hsieh</p><ul class="contribution">
+    <li>Developed physics-guided learning and control methods for quadrotor flight in confined environments.</li>
+    <li>Built an experimental testbed to evaluate geometric, nonlinear model predictive, and adaptive control strategies.</li>
+  </ul></div>
 
 </div>
 <div class="entry">
   <span class="date">2020–2024</span>
-  <div><strong>Research Associate</strong><p>National Cheng Kung University · Department of Aeronautics and Astronautics</p><p>Advised by <a href="https://zap-lab.tw/index.php?lang=en" target="_blank" rel="noopener noreferrer">Professor Li Yueh-Heng</a></p><p class="contribution">Developed Gaussian process surrogate models for predictive control of plasma thrusters in collaboration with Princeton University. Designed decentralized decision-making algorithms for distributed renewable energy systems.</p></div>
+  <div><strong>Research Associate</strong><p>National Cheng Kung University · Department of Aeronautics and Astronautics</p><p>Advised by Professor Li Yueh-Heng</p><ul class="contribution">
+    <li>Developed Gaussian process surrogate models for predictive control of plasma thrusters in collaboration with Princeton University.</li>
+    <li>Designed decentralized decision-making algorithms for distributed renewable energy systems.</li>
+  </ul></div>
 
 </div>
 </div>
@@ -106,7 +113,11 @@
 <div class="timeline">
 <div class="entry">
   <span class="date">2020–2024</span>
-  <div><strong>Co-Founder, Satellite Attitude Control Engineer &amp; Chief Business Development Officer</strong><p>Tensor Tech · New Taipei City, Taiwan</p><p class="contribution">Developed attitude determination and control algorithms for nanosatellites equipped with spherical motor–based actuators, achieving ±0.2° pointing accuracy. Led a seven-person business development team and helped the company break even in 2024. The company has since grown from five to over 40 employees.</p></div>
+  <div><strong>Co-Founder, Satellite Attitude Control Engineer &amp; Chief Business Development Officer</strong><p>Tensor Tech · New Taipei City, Taiwan</p><ul class="contribution">
+    <li>Developed attitude determination and control algorithms for nanosatellites equipped with spherical motor–based actuators, achieving ±0.2° pointing accuracy.</li>
+    <li>Led a seven-person business development team and helped the company break even in 2024.</li>
+    <li>The company has since grown from five to over 40 employees.</li>
+  </ul></div>
 
 </div>
 </div>
