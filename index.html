@@ -2,12 +2,14 @@
 .homepage .hero .portrait { width: 128px; }
 @media (min-width: 721px) {
   .homepage .hero {
-    grid-template-columns: minmax(0, 1fr) 27%;
+    grid-template-columns: minmax(0, 1fr) 24.5%;
+    column-gap: 4%;
     row-gap: 0;
     container-type: inline-size;
   }
   .homepage .hero > div { display: contents; }
   .homepage .hero > div > * { grid-column: 1; }
+  .homepage .hero .lead { text-wrap: pretty; }
   .homepage .hero .bio { grid-row: 3; }
   .homepage .hero .portrait {
     grid-column: 2;
