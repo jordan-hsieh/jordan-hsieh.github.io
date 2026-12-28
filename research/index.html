@@ -1,12 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Research | Jordan Hsieh</title><meta name="description" content="Jordan Hsieh studies how physical models and limited data can help robots control their motion under unfamiliar conditions."><script>try{if(localStorage.getItem("site-theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script><link rel="stylesheet" href="/style.css?v=research-projects-19"><link rel="icon" type="image/png" sizes="64x64" href="/assets/jh-favicon.png?v=3"><style>
+/* Reserve the tallest plasma photo’s aspect ratio on every slide. */
+#plasma-propulsion .media-stage {
+  width: 100%;
+  block-size: auto;
+  aspect-ratio: 1.3;
+  max-block-size: var(--gallery-image-height);
+  box-sizing: content-box;
+}
 @media (min-width: 721px) {
   #plasma-propulsion .media-stage {
     align-items: start;
-    box-sizing: border-box;
     padding-block-start: .4375rem;
-  }
-  #plasma-propulsion .media-stage img {
-    max-height: calc(var(--gallery-image-height) - .4375rem);
   }
 }
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
