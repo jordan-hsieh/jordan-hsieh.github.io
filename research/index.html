@@ -117,8 +117,10 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
   <h2 class="research-project-title" id="satellite-attitude-control-title">Satellite Attitude Determination and Control</h2>
   <p class="meta">Tensor Tech · Attitude estimation and control using spherical motor–based actuators</p>
 </header>
-<div class="project-copy">
+<div class="project-copy research-project-intro">
   <p>Precise attitude control of nanosatellites requires accurate state estimation and sufficient control authority despite noisy sensor measurements and stringent constraints on mass, volume, and power. Conventional reaction wheel assemblies face trade-offs between torque capability and spacecraft resource requirements, motivating the development of compact, multi-axis actuators.</p>
+</div>
+<div class="project-copy">
   <p>We developed a variable-speed, single-gimbal control moment gyroscope (VSCMG) driven by a spherical motor to increase torque capability while reducing mass, volume, and power consumption. For onboard attitude estimation, we fused measurements from gyroscopes, magnetometers, sun sensors, and star trackers using an extended Kalman filter (EKF). Based on the estimated attitude, we implemented quaternion-based PID control to generate torque commands and developed steering laws for torque allocation, singularity avoidance, and momentum management. The resulting system achieved ±0.2° pointing accuracy in orbit.</p>
 </div>
 <div class="project-media" role="group" aria-label="Satellite attitude control media">
@@ -128,7 +130,7 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 <figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Integrated ADCS with a spherical motor–driven control moment gyroscope" loading="lazy" decoding="async"></div></div><figcaption>Integrated ADCS with a spherical motor–driven control moment gyroscope</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/cmg-internal-rotor.webp" alt="Cutaway view of the spherical motor showing the internal rotor" loading="lazy" decoding="async"></div></div><figcaption>Cutaway view of the spherical motor showing the internal rotor</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><video src="/assets/adcs-full-bearing.mp4" controls muted loop playsinline preload="metadata" aria-label="ADCS demonstration on a spherical air bearing built in-house at Tensor Tech"></video></div><figcaption>ADCS demonstration on a spherical air bearing built in-house at Tensor Tech</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Hardware-in-the-loop testbed for satellite attitude determination and control<small>A spherical air bearing allows three-axis rotation. A Helmholtz cage and solar simulator reproduce the orbital magnetic field and solar spectrum, respectively.</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Hardware-in-the-loop testbed for satellite attitude determination and control<small>A spherical air bearing enables near-frictionless three-axis rotation, while a Helmholtz cage and solar simulator emulate the geomagnetic field and solar spectrum in orbit.</small></figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop sun-sensor"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/tensor-office.jpg" alt="Tensor Tech’s office in New Taipei City, Taiwan" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s office in New Taipei City, Taiwan</figcaption></figure>
 </div>
@@ -143,8 +145,10 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
   <h2 class="research-project-title" id="retractable-energy-units-title">Multi-Agent Coordination for Renewable Energy Systems</h2>
   <p class="meta">NCKU · Distributed decision-making for autonomous energy management</p>
 </header>
-<div class="project-copy">
+<div class="project-copy research-project-intro">
   <p>We invented a retractable renewable energy system that selectively deploys solar panels or wind turbines according to local weather conditions and retracts them underground to protect against extreme weather. Coordinating these systems across geographically distributed sites requires accurate local forecasts of solar irradiance and wind speed. However, regional weather forecasts often lack the spatial resolution needed to capture these variations.</p>
+</div>
+<div class="project-copy">
   <p>We developed a distributed sensor network and machine learning models to forecast local weather conditions and estimate the expected power output of each generator. A multi-agent coordination framework used these predictions to determine when to deploy, retract, or switch between solar and wind generators across the network. The resulting system increased energy generation by 47% compared with a baseline relying solely on regional weather forecasts.</p>
   <div class="mini"><a href="https://patents.google.com/patent/US12308643B2/en" target="_blank" rel="noopener noreferrer">U.S. Patent 12,308,643 B2</a></div>
 </div>
