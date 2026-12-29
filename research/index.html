@@ -17,6 +17,21 @@
 }
 #satellite-attitude-control video { aspect-ratio: 6 / 7; border-radius: 8px; }
 #satellite-attitude-control figcaption small { display: block; }
+figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { width: fit-content; max-width: 100%; margin-inline: auto; }
+.media-stage > .adcs-crop {
+  width: min(100%, calc(var(--gallery-image-height) * var(--ratio)));
+  aspect-ratio: var(--ratio);
+  border-radius: 8px;
+  overflow: hidden;
+  grid-template: 100% / 100%;
+}
+.adcs-crop img { width: 100%; height: 100%; object-fit: cover; }
+.satellite-install { --ratio: 1.333333; }
+.satellite-install img { object-position: center 53%; }
+.bearing-testbed { --ratio: 1.05263; }
+.bearing-testbed img { object-position: right center; }
+.sun-sensor { --ratio: 1.44225; }
+.sun-sensor img { transform: scale(1.25); }
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
   <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   <svg class="theme-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.9 13.4a8.9 8.9 0 0 1-10.3-10.3A9 9 0 1 0 20.9 13.4Z"/></svg>
@@ -66,8 +81,8 @@
 </div>
 <div class="project-media" role="group" aria-label="Plasma propulsion media">
   <div class="media-slides">
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-test.jpg" alt="Plasma discharge from a magnetic quadrupole thruster with an external hollow cathode" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge from a magnetic quadrupole thruster with an external hollow cathode</figcaption></figure>
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-discharge.jpg" alt="Plasma discharge from a cylindrical Hall thruster with an external hollow cathode" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge from a cylindrical Hall thruster with an external hollow cathode</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-test.jpg" alt="Hall thruster operating with an external hollow cathode inside a vacuum chamber" loading="lazy" decoding="async"></div></div><figcaption>Hall thruster operating with an external hollow cathode inside a vacuum chamber</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-discharge.jpg" alt="Vacuum chamber test of a magnetic quadrupole thruster with an external filament-heated hollow cathode" loading="lazy" decoding="async"></div></div><figcaption>Vacuum chamber test of a magnetic quadrupole thruster with an external filament-heated hollow cathode</figcaption></figure>
     <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-operation.jpg" alt="Hollow cathode discharge during experimental characterization" loading="lazy" decoding="async"></div></div><figcaption>Hollow cathode discharge during experimental characterization</figcaption></figure>
     <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-hardware.jpg" alt="Laboratory prototype of a heaterless hollow cathode after 20 hours of continuous discharge" loading="lazy" decoding="async"></div></div><figcaption>Laboratory prototype of a heaterless hollow cathode after 20 hours of continuous discharge</figcaption></figure>
   </div>
@@ -88,12 +103,13 @@
 </div>
 <div class="project-media" role="group" aria-label="Satellite attitude control media">
   <div class="media-slides">
-<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/hex20-adcs.jpg" alt="Tensor Tech’s ADCS integrated into a nanosatellite" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s ADCS integrated into a nanosatellite<small>Image credit: HEX20</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop satellite-install"><img src="/assets/hex20-adcs.jpg" alt="Tensor Tech’s ADCS integrated into a nanosatellite" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s ADCS integrated into a nanosatellite<small>Image credit: HEX20</small></figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/spacex-orbit.jpg" alt="Satellites in sun-synchronous orbit above Earth" loading="lazy" decoding="async"></div></div><figcaption>Satellites in sun-synchronous orbit above Earth<small>Image credit: SpaceX</small></figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Integrated ADCS with a spherical motor–driven control moment gyroscope" loading="lazy" decoding="async"></div></div><figcaption>Integrated ADCS with a spherical motor–driven control moment gyroscope</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/cmg-internal-rotor.webp" alt="Cutaway view of the spherical motor showing the internal rotor" loading="lazy" decoding="async"></div></div><figcaption>Cutaway view of the spherical motor showing the internal rotor</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><video src="/assets/adcs-full-bearing.mp4" controls muted loop playsinline preload="metadata" aria-label="ADCS demonstration on a spherical air bearing built in-house at Tensor Tech"></video></div><figcaption>ADCS demonstration on a spherical air bearing built in-house at Tensor Tech</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Ground-based testbed for satellite attitude determination and control</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Ground-based testbed for satellite attitude determination and control</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop sun-sensor"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/tensor-office.jpg" alt="Tensor Tech’s office in New Taipei City, Taiwan" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s office in New Taipei City, Taiwan</figcaption></figure>
 </div>
   <div class="media-controls" hidden>
