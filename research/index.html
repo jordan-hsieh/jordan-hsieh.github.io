@@ -15,7 +15,7 @@
     padding-block-start: .4375rem;
   }
 }
-#satellite-attitude-control video { aspect-ratio: 6 / 7; border-radius: 8px; }
+#satellite-attitude-control video { width: min(100%, calc(var(--gallery-image-height) * 0.93913)); height: auto; aspect-ratio: 864 / 920; object-fit: cover; object-position: center 11.36%; border-radius: 8px; }
 #satellite-attitude-control figcaption small { display: block; }
 figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { width: fit-content; max-width: 100%; margin-inline: auto; }
 .media-stage > .adcs-crop {
@@ -31,7 +31,7 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 .bearing-testbed { --ratio: 1.05263; }
 .bearing-testbed img { object-position: right center; }
 .sun-sensor { --ratio: 1.44225; }
-.sun-sensor img { transform: scale(1.25); }
+.sun-sensor img { transform: translate(1%, 12%) scale(1.25); }
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
   <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   <svg class="theme-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.9 13.4a8.9 8.9 0 0 1-10.3-10.3A9 9 0 1 0 20.9 13.4Z"/></svg>
@@ -103,12 +103,12 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 </div>
 <div class="project-media" role="group" aria-label="Satellite attitude control media">
   <div class="media-slides">
-<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop satellite-install"><img src="/assets/hex20-adcs.jpg" alt="Tensor Tech’s ADCS integrated into a nanosatellite" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s ADCS integrated into a nanosatellite<small>Image credit: HEX20</small></figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/spacex-orbit.jpg" alt="Satellites in sun-synchronous orbit above Earth" loading="lazy" decoding="async"></div></div><figcaption>Satellites in sun-synchronous orbit above Earth<small>Image credit: SpaceX</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop satellite-install"><img src="/assets/hex20-adcs.jpg" alt="Tensor Tech’s ADCS integrated into a 3U nanosatellite (10 × 10 × 30 cm)" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s ADCS integrated into a 3U nanosatellite (10 × 10 × 30 cm)<small><em>Image credit: HEX20.</em></small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/spacex-orbit.jpg" alt="View of satellites in sun-synchronous orbit prior to deployment" loading="lazy" decoding="async"></div></div><figcaption>View of satellites in sun-synchronous orbit prior to deployment<small><em>Image credit: SpaceX.</em></small></figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Integrated ADCS with a spherical motor–driven control moment gyroscope" loading="lazy" decoding="async"></div></div><figcaption>Integrated ADCS with a spherical motor–driven control moment gyroscope</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/cmg-internal-rotor.webp" alt="Cutaway view of the spherical motor showing the internal rotor" loading="lazy" decoding="async"></div></div><figcaption>Cutaway view of the spherical motor showing the internal rotor</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><video src="/assets/adcs-full-bearing.mp4" controls muted loop playsinline preload="metadata" aria-label="ADCS demonstration on a spherical air bearing built in-house at Tensor Tech"></video></div><figcaption>ADCS demonstration on a spherical air bearing built in-house at Tensor Tech</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Ground-based testbed for satellite attitude determination and control</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>The ADCS testbed uses a spherical air bearing for near-frictionless rotation about three axes, a Helmholtz cage to reproduce Earth’s magnetic field along the target orbit, and a solar simulator to approximate the solar spectrum above Earth’s atmosphere.</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop sun-sensor"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/tensor-office.jpg" alt="Tensor Tech’s office in New Taipei City, Taiwan" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s office in New Taipei City, Taiwan</figcaption></figure>
 </div>
@@ -120,18 +120,18 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 </div>
 </article>
 <article class="project research-project" id="retractable-energy-units" aria-labelledby="retractable-energy-units-title"><header class="research-project-heading">
-  <h2 class="research-project-title" id="retractable-energy-units-title">Coordinating Retractable Energy Units</h2>
-  <p class="meta">NCKU · Multi-agent coordination</p>
+  <h2 class="research-project-title" id="retractable-energy-units-title">Multi-Agent Coordination for Renewable Energy Systems</h2>
+  <p class="meta">NCKU · Distributed decision-making for autonomous energy management</p>
 </header>
 <div class="project-copy">
-  <p>Severe weather can damage exposed solar and wind generators. We proposed retractable units that shelter both underground and deploy the generator best suited to local conditions when it is safe to operate. Regional forecasts were too coarse to capture differences in sunlight and wind between sites.</p>
-  <p>I led the development of a sensor network and a machine-learning model that used local measurements to forecast conditions at each site. A multi-agent coordination framework compared expected solar and wind output and selected which generators to deploy across the network. The system generated 47% more energy than the baseline using regional forecasts alone.</p>
+  <p>We invented a retractable renewable energy system that selectively deploys solar panels or wind turbines according to local weather conditions and retracts them underground to protect against extreme weather. Coordinating these systems across geographically distributed sites requires accurate local forecasts of solar irradiance and wind speed. However, regional weather forecasts often lack the spatial resolution needed to capture these variations.</p>
+  <p>We developed a distributed sensor network and machine learning models to forecast local weather conditions and estimate the expected power output of each generator. A multi-agent coordination framework used these predictions to determine when to deploy, retract, or switch between solar and wind generators across the network. The resulting system increased energy generation by 47% compared with a baseline relying solely on regional weather forecasts.</p>
   <div class="mini"><a href="https://patents.google.com/patent/US12308643B2/en" target="_blank" rel="noopener noreferrer">U.S. Patent 12,308,643 B2</a></div>
 </div>
 <div class="project-media" role="group" aria-label="Retractable energy systems media">
-  <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Retractable solar generator concept" loading="lazy" decoding="async"></div></div><figcaption>Retractable solar generator concept</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-wind.png" alt="Retractable wind generator concept" loading="lazy" decoding="async"></div></div><figcaption>Retractable wind generator concept</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-overview.png" alt="Retractable generator unit" loading="lazy" decoding="async"></div></div><figcaption>Retractable generator unit</figcaption></figure>
+  <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Solar panels folded inside the frame (left) and deployed above it (right)" loading="lazy" decoding="async"></div></div><figcaption>Solar panels folded inside the frame (left) and deployed above it (right)</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-wind.png" alt="Vertical-axis wind turbine with blades retracted (left) and extended (right)" loading="lazy" decoding="async"></div></div><figcaption>Vertical-axis wind turbine with blades retracted (left) and extended (right)</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-overview.png" alt="Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather" loading="lazy" decoding="async"></div></div><figcaption>Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather</figcaption></figure>
 </div>
   <div class="media-controls" hidden>
     <button class="media-prev" type="button" aria-label="Previous Retractable energy systems item">Previous</button>
