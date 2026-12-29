@@ -1,11 +1,18 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Research | Jordan Hsieh</title><meta name="description" content="Jordan Hsieh studies how physical models and limited data can help robots control their motion under unfamiliar conditions."><script>try{if(localStorage.getItem("site-theme")==="light")document.documentElement.dataset.theme="light"}catch{}</script><link rel="stylesheet" href="/style.css?v=research-projects-19"><link rel="icon" type="image/png" sizes="64x64" href="/assets/jh-favicon.png?v=3"><style>
-/* Reserve the tallest plasma photo’s aspect ratio on every slide. */
+/* Match the shared frame to the Hall thruster photo. */
 #plasma-propulsion .media-stage {
   width: 100%;
   block-size: auto;
-  aspect-ratio: 1.3;
+  aspect-ratio: 3 / 2;
+  grid-template-rows: minmax(0, 1fr);
   max-block-size: var(--gallery-image-height);
   box-sizing: content-box;
+}
+#plasma-propulsion img[src$="/plasma-operation.jpg"] {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
 }
 @media (min-width: 721px) {
   .research-project > .project-media { grid-column: 1; }
@@ -86,10 +93,10 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
   <p class="meta">NCKU · Gaussian process modeling for real-time plasma control</p>
 </header>
 <div class="project-copy research-project-intro">
-  <p>Maintaining stable plasma discharges is essential for reliable thruster operation. Discharge instabilities can interrupt thruster operation, motivating control strategies that anticipate and mitigate instabilities before they develop. Model predictive control (MPC) relies on forecasting the evolution of the plasma state under different control inputs to determine how to maintain stable operation.</p>
+  <p>Maintaining stable plasma discharges is essential for reliable thruster operation. Discharge instabilities can interrupt thruster operation, motivating control strategies that anticipate and mitigate instabilities before they develop.</p>
 </div>
 <div class="project-copy">
-  <p>However, high-fidelity plasma simulations are computationally expensive for real-time control, while experimental diagnostics provide only partial and noisy observations of the plasma state.</p>
+  <p>Model predictive control (MPC) relies on forecasting the evolution of the plasma state under different control inputs to determine how to maintain stable operation. However, high-fidelity plasma simulations are computationally expensive for real-time control, while experimental diagnostics provide only partial and noisy observations of the plasma state.</p>
   <p>We developed Gaussian process surrogate models through nonlinear system identification to predict plasma discharge dynamics from limited experimental data and support real-time predictive control. We extended this framework to thruster clusters by coupling individual thruster models with pairwise plume-interaction models. The resulting framework predicted cluster behavior in configurations unseen during training.</p>
 </div>
 <div class="project-media" role="group" aria-label="Plasma propulsion media">
