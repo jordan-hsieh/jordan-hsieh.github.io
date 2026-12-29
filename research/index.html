@@ -18,11 +18,11 @@
   .research-project > .project-media { grid-column: 1; }
   .research-project > .project-copy:not(.research-project-intro) { order: 1; }
   #plasma-propulsion .media-stage {
-    align-items: start;
+    align-items: center;
     padding-block-start: .4375rem;
   }
 }
-#satellite-attitude-control video { width: min(100%, calc(var(--gallery-image-height) * 0.93913)); height: auto; aspect-ratio: 864 / 920; object-fit: cover; object-position: center 11.36%; border-radius: 8px; }
+#satellite-attitude-control video { width: min(100%, calc(var(--gallery-image-height) * 0.981818)); height: auto; aspect-ratio: 864 / 880; object-fit: cover; object-position: center 7.8125%; border-radius: 8px; }
 #satellite-attitude-control figcaption small { display: block; }
 figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { width: fit-content; max-width: 100%; margin-inline: auto; }
 .media-stage > .adcs-crop {
@@ -35,7 +35,7 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 .adcs-crop img { width: 100%; height: 100%; object-fit: cover; }
 .satellite-install { --ratio: 1.333333; }
 .satellite-install img { object-position: center 53%; }
-.bearing-testbed { --ratio: 1.05263; align-self: start; }
+.bearing-testbed { --ratio: 1.05263; align-self: center; }
 .bearing-testbed img { object-position: right center; }
 .sun-sensor { --ratio: 1.44225; }
 .sun-sensor img { transform: translate(1%, 7.9%) scale(1.16); }
@@ -57,9 +57,22 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
     display: flex;
     flex-direction: column;
   }
-  :is(#satellite-attitude-control, #retractable-energy-units) .media-stage { align-items: start; }
+  :is(#satellite-attitude-control, #retractable-energy-units) .media-stage { align-items: center; }
   :is(#satellite-attitude-control, #retractable-energy-units) .media-slides { flex: 1 0 auto; }
   #satellite-attitude-control .project-media { --gallery-image-height: min(42vw, 380px); }
+}
+#retractable-energy-units .media-stage { block-size: auto; aspect-ratio: 744 / 774; max-block-size: var(--gallery-image-height); }
+
+.research-wrap { --section-space: clamp(2rem, 3.5vw, 3rem); }
+.research-wrap .research-project:not(:first-of-type) { padding-block-start: var(--section-space); }
+.research-wrap .research-project:not(:last-of-type) { padding-block-end: var(--section-space); }
+#energy-demos { margin-block-start: 1rem; color: var(--muted); }
+@media (min-width: 721px) {
+  #satellite-attitude-control > .project-copy:not(.research-project-intro) {
+    align-self: start;
+  }
+  #satellite-attitude-control > .project-copy:not(.research-project-intro) p { margin-bottom: 0; }
+  #satellite-attitude-control > .project-copy:not(.research-project-intro) p + p { margin-top: .75rem; }
 }
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
   <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -129,9 +142,12 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
   <h2 class="research-project-title" id="satellite-attitude-control-title">Satellite Attitude Determination and Control</h2>
   <p class="meta">Tensor Tech · Attitude estimation and control using spherical motor–based actuators</p>
 </header>
+<div class="project-copy research-project-intro">
+  <p>Precise attitude control of nanosatellites requires accurate state estimation and sufficient control authority despite noisy sensor measurements and stringent constraints on mass, volume, and power.</p>
+</div>
 <div class="project-copy">
-  <p>Precise attitude control of nanosatellites requires accurate state estimation and sufficient control authority despite noisy sensor measurements and stringent constraints on mass, volume, and power. Conventional reaction wheel assemblies face trade-offs between torque capability and spacecraft resource requirements, motivating the development of compact, multi-axis actuators.</p>
-  <p>We developed a variable-speed, single-gimbal control moment gyroscope (VSCMG) driven by a spherical motor to increase torque capability while reducing mass, volume, and power consumption. For onboard attitude estimation, we fused measurements from gyroscopes, magnetometers, sun sensors, and star trackers using an extended Kalman filter (EKF). Based on the estimated attitude, we implemented quaternion-based PID control to generate torque commands and developed steering laws for torque allocation, singularity avoidance, and momentum management. The resulting system achieved ±0.2° pointing accuracy in orbit.</p>
+  <p>Conventional reaction wheel assemblies face trade-offs between torque capability and spacecraft resource requirements, motivating the development of compact, multi-axis actuators. We developed a variable-speed, single-gimbal control moment gyroscope (VSCMG) driven by a spherical motor to increase torque capability while reducing mass, volume, and power consumption.</p>
+  <p>For onboard attitude estimation, we fused measurements from gyroscopes, magnetometers, sun sensors, and star trackers using an extended Kalman filter (EKF). Based on the estimated attitude, we implemented quaternion-based PID control to generate torque commands and developed steering laws for torque allocation, singularity avoidance, and momentum management. The resulting system achieved ±0.2° pointing accuracy in orbit.</p>
 </div>
 <div class="project-media" role="group" aria-label="Satellite attitude control media">
   <div class="media-slides">
@@ -140,7 +156,7 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 <figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Integrated ADCS with a spherical motor–driven control moment gyroscope" loading="lazy" decoding="async"></div></div><figcaption>Integrated ADCS with a spherical motor–driven control moment gyroscope</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/cmg-internal-rotor.webp" alt="Cutaway view of the spherical motor showing the internal rotor" loading="lazy" decoding="async"></div></div><figcaption>Cutaway view of the spherical motor showing the internal rotor</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><video src="/assets/adcs-full-bearing.mp4" controls muted loop playsinline preload="metadata" aria-label="ADCS demonstration on a spherical air bearing built in-house at Tensor Tech"></video></div><figcaption>ADCS demonstration on a spherical air bearing built in-house at Tensor Tech</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Hardware-in-the-loop testbed for satellite attitude determination and control<small>A spherical air bearing allows three-axis rotation. A Helmholtz cage and solar simulator reproduce the orbital magnetic field and solar spectrum, respectively.</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop bearing-testbed"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Hardware-in-the-loop testbed for satellite attitude control<small>A spherical air bearing allows three-axis rotation. A Helmholtz cage and solar simulator reproduce the orbital magnetic field and solar spectrum, respectively.</small></figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image adcs-crop sun-sensor"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/tensor-office.jpg" alt="Tensor Tech’s office in New Taipei City, Taiwan" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s office in New Taipei City, Taiwan</figcaption></figure>
 </div>
@@ -161,9 +177,9 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
   <div class="mini"><a href="https://patents.google.com/patent/US12308643B2/en" target="_blank" rel="noopener noreferrer">U.S. Patent 12,308,643 B2</a></div>
 </div>
 <div class="project-media" role="group" aria-label="Retractable energy systems media">
-  <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Solar panels folded inside the frame (left) and deployed above it (right)" loading="lazy" decoding="async"></div></div><figcaption>Solar panels folded inside the frame (left) and deployed above it (right)</figcaption></figure>
+  <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render energy-overview"><img src="/assets/energy-overview.png" alt="Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather" loading="lazy" decoding="async"></div></div><figcaption>Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Solar panels folded inside the frame (left) and deployed above it (right)" loading="lazy" decoding="async"></div></div><figcaption>Solar panels folded inside the frame (left) and deployed above it (right)</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-wind.png" alt="Vertical-axis wind turbine with blades retracted (left) and extended (right)" loading="lazy" decoding="async"></div></div><figcaption>Vertical-axis wind turbine with blades retracted (left) and extended (right)</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render energy-overview"><img src="/assets/energy-overview.png" alt="Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather" loading="lazy" decoding="async"></div></div><figcaption>Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather</figcaption></figure>
 </div>
   <div class="media-controls" hidden>
     <button class="media-prev" type="button" aria-label="Previous Retractable energy systems item">Previous</button>
