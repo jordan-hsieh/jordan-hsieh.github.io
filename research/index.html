@@ -15,12 +15,14 @@
     padding-block-start: .4375rem;
   }
 }
+#satellite-attitude-control video { aspect-ratio: 6 / 7; border-radius: 8px; }
+#satellite-attitude-control figcaption small { display: block; }
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
   <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   <svg class="theme-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.9 13.4a8.9 8.9 0 0 1-10.3-10.3A9 9 0 1 0 20.9 13.4Z"/></svg>
 </button></nav></header><main class="wrap research-wrap"><section class="page-head"><h1>Research</h1></section><section class="section" aria-label="Research projects"><article class="project research-project" id="quadrotor-flight" aria-labelledby="quadrotor-flight-title"><header class="research-project-heading">
   <h2 class="research-project-title" id="quadrotor-flight-title">Quadrotor Flight Through Narrow Tubes</h2>
-  <p class="meta">Physics-guided learning to compensate for aerodynamic disturbances in confined flight</p>
+  <p class="meta">UPenn · Physics-guided learning and control for tunnel-effect compensation</p>
 </header>
 <div class="project-copy research-project-intro">
   <p>In narrow tubes, confined rotor airflow produces aerodynamic disturbances known as the tunnel effect, which can push a quadrotor off course and cause wall contact. We developed reduced-order aerodynamic models that capture the dominant effects and used neural ordinary differential equations to learn residuals that account for the unmodeled dynamics and inform disturbance compensation during flight.</p>
@@ -55,19 +57,19 @@
 </div>
 </article>
 <article class="project research-project" id="plasma-propulsion" aria-labelledby="plasma-propulsion-title"><header class="research-project-heading">
-  <h2 class="research-project-title" id="plasma-propulsion-title">System Identification for Plasma Propulsion</h2>
-  <p class="meta">NCKU · Data-driven dynamics modeling</p>
+  <h2 class="research-project-title" id="plasma-propulsion-title">Predictive Control of Plasma Thrusters</h2>
+  <p class="meta">NCKU · Gaussian process modeling for real-time plasma control</p>
 </header>
 <div class="project-copy">
-  <p>Predictive control of plasma thrusters requires models that capture how the discharge responds to changes in operating conditions. High-fidelity simulations were too computationally expensive for this purpose, and laboratory measurements were sparse and noisy. Extending predictions to thruster clusters posed a further challenge because each thruster’s plume changes the local plasma conditions around its neighbors.</p>
-  <p>I led a nonlinear system identification project that used Gaussian process surrogates to predict discharge responses from limited measurements. To extend predictions to new cluster configurations, we coupled models of individual thrusters and pairwise plume interactions through estimates of local plasma conditions. The coupled models generated predictions for configurations unseen during training.</p>
+  <p>Maintaining stable plasma discharges is essential for reliable thruster operation. Discharge instabilities can interrupt thruster operation, motivating control strategies that anticipate and mitigate instabilities before they develop. Model predictive control (MPC) relies on forecasting the evolution of the plasma state under different control inputs to determine how to maintain stable operation. However, high-fidelity plasma simulations are computationally expensive for real-time control, while experimental diagnostics provide only partial and noisy observations of the plasma state.</p>
+  <p>We developed Gaussian process surrogate models through nonlinear system identification to predict plasma discharge dynamics from limited experimental data and support real-time predictive control. We extended this framework to thruster clusters by coupling individual thruster models with pairwise plume-interaction models. The resulting framework predicted cluster behavior in configurations unseen during training.</p>
 </div>
 <div class="project-media" role="group" aria-label="Plasma propulsion media">
   <div class="media-slides">
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-test.jpg" alt="Plasma discharge test" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge test</figcaption></figure>
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-discharge.jpg" alt="Discharge experiment" loading="lazy" decoding="async"></div></div><figcaption>Discharge experiment</figcaption></figure>
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-operation.jpg" alt="Operating discharge" loading="lazy" decoding="async"></div></div><figcaption>Operating discharge</figcaption></figure>
-    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-hardware.jpg" alt="Hollow cathode hardware" loading="lazy" decoding="async"></div></div><figcaption>Hollow cathode hardware</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-test.jpg" alt="Plasma discharge from a magnetic quadrupole thruster with an external hollow cathode" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge from a magnetic quadrupole thruster with an external hollow cathode</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-discharge.jpg" alt="Plasma discharge from a cylindrical Hall thruster with an external hollow cathode" loading="lazy" decoding="async"></div></div><figcaption>Plasma discharge from a cylindrical Hall thruster with an external hollow cathode</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-operation.jpg" alt="Hollow cathode discharge during experimental characterization" loading="lazy" decoding="async"></div></div><figcaption>Hollow cathode discharge during experimental characterization</figcaption></figure>
+    <figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/plasma-hardware.jpg" alt="Laboratory prototype of a heaterless hollow cathode after 20 hours of continuous discharge" loading="lazy" decoding="async"></div></div><figcaption>Laboratory prototype of a heaterless hollow cathode after 20 hours of continuous discharge</figcaption></figure>
   </div>
   <div class="media-controls" hidden>
     <button class="media-prev" type="button" aria-label="Previous Plasma propulsion item">Previous</button>
@@ -77,16 +79,23 @@
 </div>
 </article>
 <article class="project research-project" id="satellite-attitude-control" aria-labelledby="satellite-attitude-control-title"><header class="research-project-heading">
-  <h2 class="research-project-title" id="satellite-attitude-control-title">Satellite Attitude Estimation and Control</h2>
-  <p class="meta">Tensor Tech · State estimation and constrained control</p>
+  <h2 class="research-project-title" id="satellite-attitude-control-title">Satellite Attitude Determination and Control</h2>
+  <p class="meta">Tensor Tech · Attitude estimation and control using spherical motor–based actuators</p>
 </header>
 <div class="project-copy">
-  <p>Small satellites must point accurately with noisy onboard measurements and tight limits on torque, power, and spacecraft volume. A conventional three-axis reaction-wheel arrangement uses three fixed-axis wheels. Fitting multi-axis actuation within a small spacecraft motivated the development of a more compact architecture.</p>
-  <p>I developed an extended Kalman filter for onboard attitude estimation and co-designed controllers and actuator architectures for customer satellite missions. Our team also developed a compact, variable-speed, single-gimbal control moment gyroscope driven by a spherical motor. The flight system achieved ±0.2° pointing accuracy in orbit under torque and power constraints.</p>
+  <p>Precise attitude control of nanosatellites requires accurate state estimation and sufficient control authority despite noisy sensor measurements and stringent constraints on mass, volume, and power. Conventional reaction wheel assemblies face trade-offs between torque capability and spacecraft resource requirements, motivating the development of compact, multi-axis actuators.</p>
+  <p>We developed a variable-speed, single-gimbal control moment gyroscope (VSCMG) driven by a spherical motor to increase torque capability while reducing mass, volume, and power consumption. For onboard attitude estimation, we fused measurements from gyroscopes, magnetometers, sun sensors, and star trackers using an extended Kalman filter (EKF). Based on the estimated attitude, we implemented quaternion-based PID control to generate torque commands and developed steering laws for torque allocation, singularity avoidance, and momentum management. The resulting system achieved ±0.2° pointing accuracy in orbit.</p>
 </div>
 <div class="project-media" role="group" aria-label="Satellite attitude control media">
-  <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Satellite attitude control hardware" loading="lazy" decoding="async"></div></div><figcaption>Satellite attitude control hardware</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image satellite-render"><img src="/assets/satellite-illustration.png" alt="Satellite structure illustration" loading="lazy" decoding="async"></div></div><figcaption>Satellite structure illustration</figcaption></figure></div>
+  <div class="media-slides">
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/hex20-adcs.jpg" alt="Tensor Tech’s ADCS integrated into a nanosatellite" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s ADCS integrated into a nanosatellite<small>Image credit: HEX20</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/spacex-orbit.jpg" alt="Satellites in sun-synchronous orbit above Earth" loading="lazy" decoding="async"></div></div><figcaption>Satellites in sun-synchronous orbit above Earth<small>Image credit: SpaceX</small></figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image satellite-hardware"><img src="/assets/adcs.png" alt="Integrated ADCS with a spherical motor–driven control moment gyroscope" loading="lazy" decoding="async"></div></div><figcaption>Integrated ADCS with a spherical motor–driven control moment gyroscope</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><video src="/assets/adcs-full-bearing.mp4" controls muted loop playsinline preload="metadata" aria-label="ADCS demonstration on a spherical air bearing built in-house at Tensor Tech"></video></div><figcaption>ADCS demonstration on a spherical air bearing built in-house at Tensor Tech</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/adcs-testbed.jpg" alt="Ground-based testbed for satellite attitude determination and control" loading="lazy" decoding="async"></div></div><figcaption>Ground-based testbed for satellite attitude determination and control</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/adcs-sun-sensor.jpg" alt="Miniature sun sensor for onboard attitude determination" loading="lazy" decoding="async"></div></div><figcaption>Miniature sun sensor for onboard attitude determination</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image"><img src="/assets/tensor-office.jpg" alt="Tensor Tech’s office in New Taipei City, Taiwan" loading="lazy" decoding="async"></div></div><figcaption>Tensor Tech’s office in New Taipei City, Taiwan</figcaption></figure>
+</div>
   <div class="media-controls" hidden>
     <button class="media-prev" type="button" aria-label="Previous Satellite attitude control item">Previous</button>
     <span class="media-count" aria-live="polite"></span>
@@ -129,4 +138,12 @@
       <a href="https://scholar.google.com/citations?user=i-gqVaMAAAAJ&amp;hl=zh-TW">Google Scholar</a>
     </div>
   </div>
-</footer><script>const toggle=document.querySelector(".theme-toggle");const root=document.documentElement;function updateThemeLabel(){const label=root.dataset.theme==="light"?"Switch to dark mode":"Switch to light mode";toggle.setAttribute("aria-label",label);toggle.title=label}toggle.addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";try{localStorage.setItem("site-theme",root.dataset.theme)}catch{}updateThemeLabel()});updateThemeLabel();</script><script src="/research/gallery.js?v=penn-gallery-1"></script></body></html>
+</footer><script>const toggle=document.querySelector(".theme-toggle");const root=document.documentElement;function updateThemeLabel(){const label=root.dataset.theme==="light"?"Switch to dark mode":"Switch to light mode";toggle.setAttribute("aria-label",label);toggle.title=label}toggle.addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";try{localStorage.setItem("site-theme",root.dataset.theme)}catch{}updateThemeLabel()});updateThemeLabel();</script><script src="/research/gallery.js?v=penn-gallery-1"></script><script>
+const demo = document.querySelector('#satellite-attitude-control video');
+const slide = demo.closest('.media-slide');
+new MutationObserver(() => {
+  if (!slide.hidden && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    demo.play().catch(() => {});
+  }
+}).observe(slide, { attributes: true, attributeFilter: ['hidden'] });
+</script></body></html>
