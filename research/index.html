@@ -32,7 +32,12 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 .bearing-testbed img { object-position: right center; }
 .sun-sensor { --ratio: 1.44225; }
 .sun-sensor img { transform: translate(1%, 7.9%) scale(1.16); }
-.project-demos .video-pair { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.energy-overview img { transform: scale(.90); }
+.project-demos .video-pair { grid-template-columns: repeat(2, minmax(0, 1fr)) 16px repeat(2, minmax(0, 1fr)); gap: 16px; }
+.project-demos .video-pair figcaption { white-space: nowrap; text-align: center; font-size: min(.86rem, 4vw); }
+@media (min-width: 801px) {
+  .project-demos .video-pair figure:nth-child(3) { grid-column: 4; }
+}
 .project-demos .video-pair video { aspect-ratio: 9 / 16; }
 @media (max-width: 800px) {
   .project-demos .video-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .65rem; }
@@ -136,7 +141,7 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 <div class="project-media" role="group" aria-label="Retractable energy systems media">
   <div class="media-slides"><figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-solar.png" alt="Solar panels folded inside the frame (left) and deployed above it (right)" loading="lazy" decoding="async"></div></div><figcaption>Solar panels folded inside the frame (left) and deployed above it (right)</figcaption></figure>
 <figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-wind.png" alt="Vertical-axis wind turbine with blades retracted (left) and extended (right)" loading="lazy" decoding="async"></div></div><figcaption>Vertical-axis wind turbine with blades retracted (left) and extended (right)</figcaption></figure>
-<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render"><img src="/assets/energy-overview.png" alt="Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather" loading="lazy" decoding="async"></div></div><figcaption>Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather</figcaption></figure>
+<figure class="media-slide"><div class="media-stage"><div class="research-image energy-render energy-overview"><img src="/assets/energy-overview.png" alt="Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather" loading="lazy" decoding="async"></div></div><figcaption>Solar array (left) and wind turbine (right) stowed side by side for protection during severe weather</figcaption></figure>
 </div>
   <div class="media-controls" hidden>
     <button class="media-prev" type="button" aria-label="Previous Retractable energy systems item">Previous</button>
@@ -147,8 +152,8 @@ figure figcaption { text-align: left; } figure figcaption:not(:has(small)) { wid
 
 <section class="project-demos" aria-labelledby="energy-demos">
   <h4 id="energy-demos">Deployment and retraction videos (2× speed)</h4>
-  <div class="video-pair"><figure><video src="/assets/solar-deploy.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Deployment"></video><figcaption>Solar generator · Deployment</figcaption></figure><figure><video src="/assets/solar-retract.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Retraction"></video><figcaption>Solar generator · Retraction</figcaption></figure>
-    <figure><video src="/assets/wind-deploy.mp4" controls autoplay loop muted playsinline aria-label="Wind turbine: Deployment"></video><figcaption>Wind turbine · Deployment</figcaption></figure><figure><video src="/assets/wind-retract.mp4" controls autoplay loop muted playsinline aria-label="Wind turbine: Retraction"></video><figcaption>Wind turbine · Retraction</figcaption></figure></div>
+  <div class="video-pair"><figure><video src="/assets/solar-deploy.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Deployment"></video><figcaption>Solar · Deployment</figcaption></figure><figure><video src="/assets/solar-retract.mp4" controls autoplay loop muted playsinline aria-label="Solar generator: Retraction"></video><figcaption>Solar · Retraction</figcaption></figure>
+    <figure><video src="/assets/wind-deploy.mp4" controls autoplay loop muted playsinline aria-label="Wind turbine: Deployment"></video><figcaption>Wind · Deployment</figcaption></figure><figure><video src="/assets/wind-retract.mp4" controls autoplay loop muted playsinline aria-label="Wind turbine: Retraction"></video><figcaption>Wind · Retraction</figcaption></figure></div>
 </section>
 </article></section></main><footer class="foot">
   <div class="wrap">
