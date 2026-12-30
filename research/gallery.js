@@ -17,6 +17,10 @@ document.querySelectorAll(".project-media").forEach((gallery) => {
 
   controls.querySelector(".media-prev").addEventListener("click", () => show(current - 1));
   controls.querySelector(".media-next").addEventListener("click", () => show(current + 1));
+  gallery.addEventListener("viewer-select", event => {
+    const index = slides.indexOf(event.target);
+    if (index >= 0 && index !== current) show(index);
+  });
   show(0);
   controls.hidden = false;
 });
