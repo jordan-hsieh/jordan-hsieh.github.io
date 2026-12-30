@@ -100,6 +100,19 @@ html:has(#media-viewer[open]) { overflow: hidden; }
 #media-viewer img.energy { background: white; }
 #media-viewer p { max-width: 75ch; margin: 10px auto 0; text-align: center; font-size: .95rem; line-height: 1.4; }
 #media-viewer small { display: block; }
+#media-viewer .viewer-step {
+  position: fixed; top: 50%; transform: translateY(-50%); margin: 0;
+  width: 46px; height: 46px; padding: 0; z-index: 2;
+}
+#media-viewer .viewer-step:hover { background: #28434d; }
+#media-viewer .viewer-prev { left: max(10px, env(safe-area-inset-left)); }
+#media-viewer .viewer-next { right: max(10px, env(safe-area-inset-right)); }
+#media-viewer .viewer-count { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+@media(max-width: 720px) {
+  #media-viewer .viewer-step { position: absolute; top: 0; transform: none; width: 42px; height: 42px; }
+  #media-viewer .viewer-prev { left: calc(50% - 96px); }
+  #media-viewer .viewer-next { right: calc(50% - 96px); }
+}
 </style></head><body><header class="site-header"><nav class="nav wrap" aria-label="Main navigation"><a class="brand" href="/">Jordan Hsieh</a><div class="links"><a href="/">Home</a><a href="/research/" aria-current="page">Research</a><a href="/publications/">Publications</a></div><button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
   <svg class="theme-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   <svg class="theme-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.9 13.4a8.9 8.9 0 0 1-10.3-10.3A9 9 0 1 0 20.9 13.4Z"/></svg>
@@ -236,6 +249,9 @@ new MutationObserver(() => {
 </script>
 <dialog id="media-viewer" aria-label="Enlarged research media">
   <button type="button" aria-label="Close viewer" autofocus>×</button>
+  <button type="button" class="viewer-step viewer-prev" aria-label="Previous item">‹</button>
+  <span class="viewer-count" aria-live="polite"></span>
+  <button type="button" class="viewer-step viewer-next" aria-label="Next item">›</button>
   <div></div><p></p>
 </dialog>
 <script>
@@ -246,7 +262,9 @@ new MutationObserver(() => {
   const caption = viewer.querySelector('p');
   let source, resume;
   function openMedia(item) {
-    if (viewer.open) return;
+    if (viewer.open) release(false);
+    const items = galleryItems(item);
+    viewer.querySelector('.viewer-count').textContent = (items.indexOf(item) + 1) + ' / ' + items.length;
     source = item;
     const video = item.tagName === 'VIDEO';
     const large = document.createElement(video ? 'video' : 'img');
@@ -266,19 +284,36 @@ new MutationObserver(() => {
     }
     stage.replaceChildren(large);
     caption.innerHTML = item.closest('figure')?.querySelector('figcaption')?.innerHTML || '';
-    viewer.showModal();
+    if (!viewer.open) viewer.showModal();
     if (video) large.play().catch(() => {});
   }
-  viewer.onclick = e => {
-    if (e.target === viewer || e.target === stage || e.target.closest('button')) viewer.close();
+  function galleryItems(item) {
+    return [...item.closest('.media-slides, .video-pair').querySelectorAll('img, video')];
+  }
+  function step(delta) {
+    const items = galleryItems(source);
+    openMedia(items[(items.indexOf(source) + delta + items.length) % items.length]);
+  }
+  viewer.querySelector('.viewer-prev').onclick = () => step(-1);
+  viewer.querySelector('.viewer-next').onclick = () => step(1);
+  viewer.onkeydown = e => {
+    if (e.target.tagName === 'VIDEO' || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      step(e.key === 'ArrowLeft' ? -1 : 1);
+    }
   };
-  viewer.onclose = () => {
+  viewer.onclick = e => {
+    if (e.target === viewer || e.target === stage || e.target.closest('button[autofocus]')) viewer.close();
+  };
+  viewer.onclose = () => release(true);
+  function release(closing) {
     const player = stage.querySelector('video');
     if (player) {
       const playing = !player.paused;
       player.pause();
       if (player.readyState) source.currentTime = player.currentTime;
-      if (resume && playing) source.play().catch(() => {});
+      if (closing && resume && playing && !source.closest("[hidden]")) source.play().catch(() => {});
     }
     stage.replaceChildren();
   };
